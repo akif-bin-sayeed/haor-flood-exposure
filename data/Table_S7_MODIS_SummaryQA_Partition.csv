@@ -1,0 +1,3 @@
+system:index,nodata_ha,qa0_good_ha,qa1_marginal_ha,qa2_snow_ha,qa3_cloudy_ha,total_flood_crop_ha,year,.geo
+0,0.0,143318.93101094267,824.9918417904893,0.0,0.0,144143.9228527332,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.0,52831.58587263826,53922.938772512636,0.0,843.7144642490965,107598.23910940017,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"

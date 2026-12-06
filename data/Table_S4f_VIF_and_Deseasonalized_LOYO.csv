@@ -1,0 +1,16 @@
+Feature,VIF,Deseas_Brier,Deseas_BSS_OOF
+VV,1289226563.32,,
+VH,2308388702.66,,
+vv_vh_diff_db,638999868.48,,
+upstream_vv,7.68,,
+rain_15d_mm,26.62,,
+rain_7d_mm,4.65,,
+upstream_rain_15d_mm,29.17,,
+soil_moisture,9.43,,
+temp_c,5.51,,
+wind_ms,2.92,,
+modis_evi,7.32,,
+modis_ndwi,4.09,,
+DESEASONALIZED_Hydro-Met (LR),0.791,0.1801,-0.426
+DESEASONALIZED_All Multisource (RF),0.906,0.0864,0.316
+DESEASONALIZED_All Multisource (XGB),0.925,0.0925,0.268

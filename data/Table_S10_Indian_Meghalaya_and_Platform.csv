@@ -1,0 +1,8 @@
+system:index,chirps_mm,era5_mm,region,window_tag,year,.geo
+0,209.74204421166556,331.9870470152705,Indian_Meghalaya_25.2N_25.8N,Event_9d,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,159.73861775613412,266.8402451251732,Indian_Meghalaya_25.2N_25.8N,Event_9d,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,291.09993916151444,480.5505190334208,Indian_Meghalaya_25.2N_25.8N,Full_Window,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,329.2708410380947,455.23916409082375,Indian_Meghalaya_25.2N_25.8N,Full_Window,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,13.001671549592823,120.51684015169569,Indian_Meghalaya_25.2N_25.8N,Antecedent_30d,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,288.1577335103035,247.38927555560144,Indian_Meghalaya_25.2N_25.8N,Antecedent_30d,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,30,0,A,S1_Platform_Audit_2026,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,12 @@
+system:index,config,consensus_ha,mask,mode,union_ha,year,.geo
+0,Primary_2017_30m,109447.46762966312,crop,min_then_filter,177130.42931445292,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Primary_2026_30m,85887.32516766673,crop,min_then_filter,129790.33750561427,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Trunc10May_2026_30m,73113.69643222154,crop,min_then_filter,111529.7492326181,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,FilterThenMin_2017_30m,106045.88928726698,crop,filter_then_min,168648.23932474921,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,FilterThenMin_2026_30m,80597.66760382151,crop,filter_then_min,123191.35066753003,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,CropPlusWet_2017_30m,168198.88742486323,cropwet,min_then_filter,242343.08615882669,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,CropPlusWet_2026_30m,141815.16036999653,cropwet,min_then_filter,193292.28511564722,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Harmonized_MarBase_2026,82901.890882511,crop,min_then_filter,124782.30882794954,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,WetBase_Below_m15_2017Mar,10313.292388367925,crop,baseline,48264.68899802883,2017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,WetBase_Below_m15_2026Apr,3574.956479134211,crop,baseline,16473.17692657529,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,WetBase_Below_m15_2026Mar,8138.845131584473,crop,baseline,42065.38103160234,2026,"{""type"":""MultiPoint"",""coordinates"":[]}"

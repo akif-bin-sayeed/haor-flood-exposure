@@ -1,0 +1,9 @@
+Model,Brier_2025,Specificity_050,Floods_Detected_050,TN,FP,FN,TP
+Calendar,0.122,0.8,2/2,8,2,0,2
+SAR only (LR),0.084,0.9,2/2,9,1,0,2
+Hydro-Met (LR),0.137,0.8,2/2,8,2,0,2
+Multisource LR,0.111,0.9,2/2,9,1,0,2
+Calendar + Multisource LR,0.103,0.9,2/2,9,1,0,2
+Random Forest,0.114,0.9,1/2,9,1,1,1
+Calendar + Random Forest,0.102,0.9,1/2,9,1,1,1
+XGBoost,0.18,0.9,0/2,9,1,2,0
